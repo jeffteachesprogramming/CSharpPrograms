@@ -1,0 +1,8 @@
+C:\Users\jpscott\Desktop\C#Programs\FifthIterationBMIConsole\bin\Release\FifthIterationBMIConsole.exe.config
+C:\Users\jpscott\Desktop\C#Programs\FifthIterationBMIConsole\bin\Release\FifthIterationBMIConsole.exe
+C:\Users\jpscott\Desktop\C#Programs\FifthIterationBMIConsole\bin\Release\FifthIterationBMIConsole.pdb
+C:\Users\jpscott\Desktop\C#Programs\FifthIterationBMIConsole\obj\Release\FifthIterationBMIConsole.csproj.AssemblyReference.cache
+C:\Users\jpscott\Desktop\C#Programs\FifthIterationBMIConsole\obj\Release\FifthIterationBMIConsole.csproj.CoreCompileInputs.cache
+C:\Users\jpscott\Desktop\C#Programs\FifthIterationBMIConsole\obj\Release\FifthIterationBMIConsole.exe
+C:\Users\jpscott\Desktop\C#Programs\FifthIterationBMIConsole\obj\Release\FifthIterationBMIConsole.pdb
+C:\Users\jpscott\Desktop\C#Programs\FifthIterationBMIConsole\obj\Release\FifthIterationBMIConsole.exe.config

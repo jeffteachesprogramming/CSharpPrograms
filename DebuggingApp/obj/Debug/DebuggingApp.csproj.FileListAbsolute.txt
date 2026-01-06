@@ -1,0 +1,10 @@
+C:\Users\jpscott\Desktop\C#Programs\DebuggingApp\bin\Debug\DebuggingApp.exe.config
+C:\Users\jpscott\Desktop\C#Programs\DebuggingApp\bin\Debug\DebuggingApp.exe
+C:\Users\jpscott\Desktop\C#Programs\DebuggingApp\bin\Debug\DebuggingApp.pdb
+C:\Users\jpscott\Desktop\C#Programs\DebuggingApp\obj\Debug\DebuggingApp.csproj.AssemblyReference.cache
+C:\Users\jpscott\Desktop\C#Programs\DebuggingApp\obj\Debug\DebuggingApp.Form1.resources
+C:\Users\jpscott\Desktop\C#Programs\DebuggingApp\obj\Debug\DebuggingApp.Properties.Resources.resources
+C:\Users\jpscott\Desktop\C#Programs\DebuggingApp\obj\Debug\DebuggingApp.csproj.GenerateResource.cache
+C:\Users\jpscott\Desktop\C#Programs\DebuggingApp\obj\Debug\DebuggingApp.csproj.CoreCompileInputs.cache
+C:\Users\jpscott\Desktop\C#Programs\DebuggingApp\obj\Debug\DebuggingApp.exe
+C:\Users\jpscott\Desktop\C#Programs\DebuggingApp\obj\Debug\DebuggingApp.pdb

@@ -1,0 +1,10 @@
+C:\Users\jpscott\Desktop\C#Programs\FifthIterationBMIConsole\bin\Debug\FifthIterationBMIConsole.exe.config
+C:\Users\jpscott\Desktop\C#Programs\FifthIterationBMIConsole\bin\Debug\FifthIterationBMIConsole.exe
+C:\Users\jpscott\Desktop\C#Programs\FifthIterationBMIConsole\bin\Debug\FifthIterationBMIConsole.pdb
+C:\Users\jpscott\Desktop\C#Programs\FifthIterationBMIConsole\obj\Debug\FifthIterationBMIConsole.csproj.AssemblyReference.cache
+C:\Users\jpscott\Desktop\C#Programs\FifthIterationBMIConsole\obj\Debug\FifthIterationBMIConsole.csproj.CoreCompileInputs.cache
+C:\Users\jpscott\Desktop\C#Programs\FifthIterationBMIConsole\obj\Debug\FifthIterationBMIConsole.exe
+C:\Users\jpscott\Desktop\C#Programs\FifthIterationBMIConsole\obj\Debug\FifthIterationBMIConsole.pdb
+C:\Users\jpscott\Desktop\C#Programs\FifthIterationBMIConsole\bin\Debug\Validation.dll
+C:\Users\jpscott\Desktop\C#Programs\FifthIterationBMIConsole\bin\Debug\Validation.pdb
+C:\Users\jpscott\Desktop\C#Programs\FifthIterationBMIConsole\obj\Debug\FifthIte.511151B5.Up2Date
